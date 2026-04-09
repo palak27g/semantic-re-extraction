@@ -1,0 +1,13 @@
+# Ignore model weights
+models/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+nlp_env/
+
+# OS
+.DS_Store
