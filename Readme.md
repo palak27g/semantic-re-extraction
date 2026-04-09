@@ -45,6 +45,18 @@ Dependency Score: 6.0
 
 The trained model is not included due to size limits.
 
+## 📓 Training Notebook
+
+The full training and evaluation pipeline is available in:
+
+`notebook/semantic_re_training.ipynb`
+
+This includes:
+- Dataset preprocessing
+- Model fine-tuning (BERT)
+- Evaluation metrics (Accuracy, F1)
+- Sample predictions
+
 ## 🛠️ Installation
 
 ```bash
