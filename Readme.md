@@ -43,6 +43,8 @@ Dependency Score: 6.0
 
 ---
 
+The trained model is not included due to size limits.
+
 ## 🛠️ Installation
 
 ```bash
